@@ -90,7 +90,10 @@ domain_set:
   - production-copilot-host.webpubsub.azure.com
   - production-openaicom-storage.azureedge.net
   - q-developer-integration.us-east-1.api.aws
+  - r.bing.com
   - roovza-launches.appsflyersdk.com
+  - roovza.inapps.appsflyersdk.com
+  - roovza.skadsdk.appsflyersdk.com
   - sam2.metademolab.com
   - self.events.data.microsoft.com
   - servd-anthropic-website.b-cdn.net
@@ -127,11 +130,13 @@ domain_suffix_set:
   - ai.google.dev
   - ai.meta.com
   - ai.studio
+  - ai21.com
   - aicode.googleapis.com
   - aicoin.com
   - aida.googleapis.com
   - aidemos.meta.com
   - aimoon.com
+  - aiplatform.googleapis.com
   - aisandbox-pa.googleapis.com
   - aistudio.google.com
   - algolia.net
@@ -147,6 +152,7 @@ domain_suffix_set:
   - antspace.dev
   - anythingllm.com
   - api.microsoftapp.net
+  - api.nvidia.com
   - api.revenuecat.com
   - api.statsig.com
   - apis.google.com
@@ -307,6 +313,7 @@ domain_suffix_set:
   - coderabbit.ai
   - coderabbit.gallery.vsassets.io
   - cody.dev
+  - cognition.ai
   - cohere.ai
   - cohere.com
   - coin.dance
@@ -315,6 +322,7 @@ domain_suffix_set:
   - coincheckup.com
   - coincodex.com
   - coingecko.com
+  - coinglass.com
   - coinmarketcap.com
   - coinmetrics.io
   - coinone.co.kr
@@ -411,8 +419,10 @@ domain_suffix_set:
   - ethfans.org
   - ethgasstation.info
   - ewapool.net
+  - exa.ai
   - f2pool.com
   - factory.ai
+  - fal.ai
   - featuregates.org
   - filecoin.io
   - firebaseinstallations.googleapis.com
@@ -427,7 +437,9 @@ domain_suffix_set:
   - g.ai
   - gamma.app
   - gate.ac
+  - gate.com
   - gate.io
+  - gateimg.com
   - gateway.icloud.com
   - geller-pa.googleapis.com
   - gemini.com
@@ -440,6 +452,7 @@ domain_suffix_set:
   - genspark.ai
   - githubcopilot.com
   - glassnode.com
+  - gmgn.ai
   - grammarly.com
   - grazie.ai
   - grazie.aws.intellij.net
@@ -457,9 +470,11 @@ domain_suffix_set:
   - heco-scan.com
   - hecochain.com
   - hecoview.com
+  - heygen.ai
   - heygen.com
   - hf.co
   - hf.space
+  - higgsfield.ai
   - htx.com
   - huggingface.co
   - hyperliquid.xyz
@@ -469,6 +484,7 @@ domain_suffix_set:
   - identrust.com
   - ideogram.ai
   - inflection.ai
+  - infura.io
   - intercom.io
   - intercomcdn.com
   - interface.feedback
@@ -488,6 +504,7 @@ domain_suffix_set:
   - kiro.dev
   - korbit.co.kr
   - kraken.com
+  - krea.ai
   - kucoin.com
   - labs.google
   - labs.google.com
@@ -522,6 +539,7 @@ domain_suffix_set:
   - makerdao.com
   - makersplace.com
   - makersuite.google.com
+  - manus.ai
   - manus.im
   - manuscdn.com
   - marscode.com
@@ -534,6 +552,7 @@ domain_suffix_set:
   - meta.ai
   - metaaiusercontent.com
   - metaaivm.com
+  - mexc.co
   - mexc.com
   - midjourney.com
   - minimax.io
@@ -572,6 +591,7 @@ domain_suffix_set:
   - okex.com
   - oklink.com
   - ollama.com
+  - onekey.so
   - opal.google
   - opal.google.com
   - openai.com
@@ -598,11 +618,13 @@ domain_suffix_set:
   - phind.com
   - pi.ai
   - pika.art
+  - pixverse.ai
   - plannotator.ai
   - poe.com
   - poecdn.net
   - poloniex.com
   - poly.network
+  - polymarket.com
   - pool.ntp.org
   - poolin.com
   - pplx.ai
@@ -615,6 +637,7 @@ domain_suffix_set:
   - rabby.io
   - raydium.io
   - recraft.ai
+  - reka.ai
   - repl.co
   - repl.it
   - replicate.com
@@ -630,6 +653,7 @@ domain_suffix_set:
   - saasexch.com
   - saasexch.info
   - saasexch.io
+  - safepal.com
   - segment.io
   - sentry.io
   - sgpstatp.com
@@ -703,9 +727,11 @@ domain_suffix_set:
   - tron-sg.bytelemon.com
   - tronlink.org
   - tronscan.org
+  - trustwallet.com
   - trustwalletapp.com
   - ttadsmanager.com
   - ttapis.com
+  - ttcdn-us.com
   - ttdns2.com
   - ttlivecdn.com
   - ttoversea.net
@@ -723,6 +749,8 @@ domain_suffix_set:
   - vibes.ai
   - viewbase.com
   - vitalik.ca
+  - walletconnect.com
+  - walletconnect.org
   - watchtheburn.com
   - wbtc.network
   - windsurf.build
