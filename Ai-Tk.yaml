@@ -199,6 +199,7 @@ domain_suffix_set:
   - binancezh.sh
   - binancezh.top
   - bing-shopping.microsoft-falcon.io
+  - bingx.com
   - bisq.io
   - bisq.network
   - bitbank.cc
@@ -212,7 +213,9 @@ domain_suffix_set:
   - bitfinex.com
   - bitflyer.com
   - bitflyer.jp
+  - bitget.com
   - bithumb.com
+  - bitmart.com
   - bitmex.com
   - bitnodes.earn.com
   - bitquick.co
@@ -223,6 +226,7 @@ domain_suffix_set:
   - blockchain.com
   - blockchair.com
   - bloks.io
+  - blur.io
   - bmwweb.solutions
   - bnappweb.black
   - bnappzh.co
@@ -335,6 +339,7 @@ domain_suffix_set:
   - crewai.com
   - crixet.com
   - crunchbase.com
+  - crypto.com
   - crypto51.app
   - cryptoart.io
   - cryptocompare.com
@@ -347,6 +352,7 @@ domain_suffix_set:
   - cursor.sh
   - cursorapi.com
   - cursorvm.com
+  - curve.fi
   - dapp.review
   - dappradar.com
   - dcabtc.com
@@ -360,10 +366,12 @@ domain_suffix_set:
   - defillama.com
   - defipulse.com
   - defirate.com
+  - deribit.com
   - descript.com
   - devcon.org
   - devin.ai
   - devmachine.ai
+  - dexscreener.com
   - dextools.io
   - diabrowser.com
   - diabrowser.engineering
@@ -452,7 +460,9 @@ domain_suffix_set:
   - heygen.com
   - hf.co
   - hf.space
+  - htx.com
   - huggingface.co
+  - hyperliquid.xyz
   - ibytedtos.com
   - ibyteimg.com
   - icodrops.com
@@ -471,6 +481,7 @@ domain_suffix_set:
   - jetbrains.ai
   - jules.google
   - jules.google.com
+  - jup.ag
   - kilo.ai
   - kilo.codes
   - kimi.ai
@@ -485,8 +496,10 @@ domain_suffix_set:
   - launchdarkly.com
   - lcicat.org
   - lcicollections.org
+  - ledger.com
   - leonardo.ai
   - lf3-static.bytednsdoc.com
+  - lido.fi
   - lightning.community
   - lightning.engineering
   - liquid.com
@@ -502,7 +515,9 @@ domain_suffix_set:
   - lovable.dev
   - lovart.ai
   - lpsnmedia.net
+  - luma.ai
   - lumalabs.ai
+  - magiceden.io
   - magnific.com
   - makerdao.com
   - makersplace.com
@@ -593,9 +608,11 @@ domain_suffix_set:
   - pplx.ai
   - proactivebackend-pa.googleapis.com
   - pstatp.com
+  - pump.fun
   - q.eu-central-1.amazonaws.com
   - q.us-east-1.amazonaws.com
   - qoder.com
+  - rabby.io
   - raydium.io
   - recraft.ai
   - repl.co
@@ -622,6 +639,7 @@ domain_suffix_set:
   - smoot.apple.com
   - snssdk.com
   - solana.com
+  - solscan.io
   - sora.com
   - sourcegraph.com
   - spacexsi.com
@@ -680,6 +698,7 @@ domain_suffix_set:
   - tradingview.com
   - trae-api-sg.mchost.guru
   - trae.ai
+  - trezor.io
   - tripo3d.ai
   - tron-sg.bytelemon.com
   - tronlink.org
