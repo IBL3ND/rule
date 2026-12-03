@@ -606,6 +606,7 @@ domain_suffix_set:
   - opensea.io
   - openspec.dev
   - optimism.io
+  - osl.com
   - otter.ai
   - oystermercury.top
   - pancakeswap.com
@@ -629,6 +630,7 @@ domain_suffix_set:
   - poolin.com
   - pplx.ai
   - proactivebackend-pa.googleapis.com
+  - probit.com
   - pstatp.com
   - pump.fun
   - q.eu-central-1.amazonaws.com
@@ -743,6 +745,7 @@ domain_suffix_set:
   - udio.com
   - unisat.io
   - uniswap.org
+  - upbit.com
   - v0.app
   - v0.dev
   - vfat.tools
