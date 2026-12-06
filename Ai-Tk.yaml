@@ -24,7 +24,6 @@ domain_set:
   - browser-intake-datadoghq.com
   - browser-intake-us5-datadoghq.com
   - cdn.growthbook.io
-  - cdn.openaimerge.com
   - cdn.usefathom.com
   - client-telemetry.us-east-1.amazonaws.com
   - cloudaicompanion.googleapis.com
@@ -255,6 +254,8 @@ domain_suffix_set:
   - btc.com
   - btcbox.co.jp
   - bybit.com
+  - bybit.eu
+  - bybit.kz
   - bytedance.com
   - bytedance.net
   - bytedapm.com
@@ -603,6 +604,7 @@ domain_suffix_set:
   - openai.org
   - openaiapi-site.azureedge.net
   - openaicom.imgix.net
+  - openaimerge.com
   - openart.ai
   - openclaw.ai
   - opencode.ai
@@ -660,6 +662,8 @@ domain_suffix_set:
   - saasexch.info
   - saasexch.io
   - safepal.com
+  - sakana.ai
+  - searchgpt.com
   - segment.io
   - sentry.io
   - sgpstatp.com
