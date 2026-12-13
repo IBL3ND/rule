@@ -1,17 +1,21 @@
 # AI + TikTok + 虚拟货币分流规则合集
 # 合并自 blackmatrix7 (TikTok/OpenAI)、Repcz (TikTok/OpenAI/AI/Crypto)、EAlyce (OpenAI)、YUDIDIFEI (AI)、yfamilys (Binance) 共 9 个规则集，去重后合并为 Egern 规则集格式
-# 更新日期: 2026-12-11
-# 另人工补充 60 条（主流交易所/钱包/DeFi/AI 服务 + 多源对比分析补漏）
+# 更新日期: 2026-12-13
+# 另人工补充 62 条（主流交易所/钱包/DeFi/AI 服务 + 多源对比分析补漏）
 
 no_resolve: true
 domain_set:
   - 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
   - accountscenter.meta.com
   - ai.developer.meta.com
+  - aicode.clients.google.com
+  - alkalicore-pa.clients.google.com
+  - alkalimakersuite-pa.clients.google.com
   - anthropic-com.ghost.io
   - anthropic.com.cdn.cloudflare.net
   - antigravity-pa.googleapis.com
   - antigravity.googleapis.com
+  - antigravity.static.usercontent.goog
   - api.cloudflare.com
   - api.github.com
   - api.msn.com
@@ -106,6 +110,7 @@ domain_set:
   - storage.googleapis.com
   - sydney.bing.com
   - token-api.metaswap.codefi.network
+  - webchannel-alkalimakersuite-pa.clients.google.com
   - www.bing.com
   - zftksc.cdn-settings.appsflyersdk.com
   - zftksc.launches.appsflyersdk.com
@@ -133,6 +138,7 @@ domain_suffix_set:
   - ai.cloudflare.com
   - ai.com
   - ai.google.dev
+  - ai.jetbrains.com
   - ai.meta.com
   - ai.studio
   - ai21.com
@@ -505,6 +511,7 @@ domain_suffix_set:
   - jasper.ai
   - jaxx.io
   - jetbrains.ai
+  - jetski-webchannel.googleapis.com
   - jules.google
   - jules.google.com
   - jup.ag
