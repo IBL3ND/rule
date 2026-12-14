@@ -1,6 +1,6 @@
 # CN 国内规则集（Egern 原生格式）
 # 来源: QuixoticHeart cn.yaml + blackmatrix7 ChinaMaxNoIP + MetaCubeX geosite cn + Loyalsoldier direct（国内部分）+ Hackl0us CN + 人工补漏，合并去重
-# 更新: 2026-12-14 | 共 112551 条
+# 更新: 2026-12-14 | 共 112562 条
 
 no_resolve: true
 domain_set:
@@ -24977,6 +24977,7 @@ domain_suffix_set:
 - cotek-robotics.com
 - cotenhao31.net
 - cotong.com
+- cotti.com
 - cotticoffee.com
 - cotv.tv
 - couas.com
@@ -35361,6 +35362,7 @@ domain_suffix_set:
 - form-create.com
 - formeasy.cc
 - formingcn.com
+- formovie.com
 - formssi.com
 - formtalk.net
 - formysql.com
@@ -55660,6 +55662,7 @@ domain_suffix_set:
 - joyours2019.com
 - joyowo.com
 - joyplus.tv
+- joyrun.com
 - joyshebao.com
 - joyslink.com
 - joyson.com
@@ -64496,6 +64499,7 @@ domain_suffix_set:
 - manmanzou.com
 - manmeilp.com
 - manmu.net
+- mannercoffee.com
 - mannian.com
 - manogk.com
 - manongdao.com
@@ -66995,6 +66999,7 @@ domain_suffix_set:
 - moore8.com
 - moorecat.com
 - mooreelite.com
+- moorethreads.com
 - moorext.com
 - moowo.com
 - mooyuu.com
@@ -72735,6 +72740,7 @@ domain_suffix_set:
 - perfectlingo.com
 - perfecttradinghk.com
 - perfectwatchen.com
+- perfectworld.com
 - perfma.net
 - peropero.net
 - peroperogames.com
@@ -75265,6 +75271,7 @@ domain_suffix_set:
 - qingjiansoft.com
 - qingjiaocloud.com
 - qingju.com
+- qingjubike.com
 - qingkai.net
 - qingkan.tw
 - qingkaoyan.com
@@ -83976,6 +83983,7 @@ domain_suffix_set:
 - smhyplay.com
 - smianet.com
 - smic-sh.com
+- smic.com
 - smicc.com
 - smicrobe.com
 - smics.com
@@ -93003,6 +93011,7 @@ domain_suffix_set:
 - v1zhushou.com
 - v2b3.com
 - v2ex.cc
+- v2ex.com
 - v2kt.com
 - v2vm.com
 - v2xdatacenter.com
@@ -93417,6 +93426,7 @@ domain_suffix_set:
 - viczz.com
 - vid12060hl.com
 - viday.org
+- vidda.com
 - vidda.tv
 - videaba.com
 - videasoft.com
@@ -108224,6 +108234,7 @@ domain_suffix_set:
 - zedyer.com
 - zeedao.com
 - zeehoev.com
+- zeekr.com
 - zeekrgroup.com
 - zeekrlife.com
 - zeekrline.com
