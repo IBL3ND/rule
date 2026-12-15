@@ -1,6 +1,6 @@
 # CN 国内规则集（Egern 原生格式）
 # 来源: QuixoticHeart cn.yaml + blackmatrix7 ChinaMaxNoIP + MetaCubeX geosite cn + Loyalsoldier direct（国内部分）+ Hackl0us CN + 人工补漏，合并去重
-# 更新: 2026-12-14 | 共 112562 条
+# 更新: 2026-12-15 | 共 112574 条
 
 no_resolve: true
 domain_set:
@@ -15041,6 +15041,7 @@ domain_suffix_set:
 - beifuni.com
 - beigangyouxuan.com
 - beigedi.com
+- beigene.com
 - beiguorc.com
 - beihai365.com
 - beihai97.com
@@ -15236,6 +15237,7 @@ domain_suffix_set:
 - benzhb.com
 - benzhiwangluo.com
 - benztto.com
+- beonemedicines.com
 - beony.com
 - beook.com
 - bepal.pro
@@ -26145,6 +26147,7 @@ domain_suffix_set:
 - csomick.com
 - cspasz.org
 - cspbj.com
+- cspc.com.hk
 - cspcbaike.com
 - cspda.net
 - cspengyuan.com
@@ -51411,6 +51414,7 @@ domain_suffix_set:
 - infarts.net
 - inferoey.com
 - infertilitybridge.com
+- infervision.com
 - infimotion.com
 - infineon-autoeco.com
 - infini-ai.com
@@ -55536,6 +55540,7 @@ domain_suffix_set:
 - johnmedia.com
 - johouse.com
 - joiest.com
+- joincare.com
 - joinchitchat.com
 - joindata.net
 - joineonlux.com
@@ -61775,6 +61780,7 @@ domain_suffix_set:
 - linkcubecloud.net
 - linkdesign.tech
 - linkdialy.com
+- linkdoc.com
 - linkeabc.com
 - linkease.com
 - linkease.net
@@ -77559,6 +77565,7 @@ domain_suffix_set:
 - renfutm.com
 - renguokeji.com
 - renhaocw.com
+- renhe.com
 - renhuaicode.com
 - renji.com
 - renjian.com
@@ -82632,6 +82639,7 @@ domain_suffix_set:
 - shukuai3.com
 - shukuajing.com
 - shukuge.com
+- shukun.net
 - shukun.press
 - shukwai.com
 - shulanapp.com
@@ -83367,6 +83375,7 @@ domain_suffix_set:
 - sinotrukinternational.com
 - sinotrust-group.com
 - sinoturning.com
+- sinovac.com
 - sinovale.com
 - sinovast.com
 - sinovatech.com
@@ -97856,6 +97865,7 @@ domain_suffix_set:
 - wuxiamt.com
 - wuxianhaibao.com
 - wuxiantu.com
+- wuxiapptec.com
 - wuxiatools.com
 - wuxiatu.com
 - wuxibiologics.com
@@ -100785,6 +100795,7 @@ domain_suffix_set:
 - xiuxmanhua.com
 - xiuzhan365.com
 - xiuzhanwang.com
+- xiuzheng.com
 - xivcdn.com
 - xiwan.vip
 - xiwang.com
@@ -104106,6 +104117,7 @@ domain_suffix_set:
 - yiduoliang.com
 - yiduoxinya.com
 - yiduqiang.com
+- yidutech.com
 - yiduwater.com
 - yiec.com
 - yiernews.com
