@@ -1,6 +1,6 @@
 # CN 国内规则集（Egern 原生格式）
 # 来源: QuixoticHeart cn.yaml + blackmatrix7 ChinaMaxNoIP + MetaCubeX geosite cn + Loyalsoldier direct（国内部分）+ Hackl0us CN + 人工补漏，合并去重
-# 更新: 2026-12-15 | 共 112574 条
+# 更新: 2026-12-16 | 共 112580 条
 
 no_resolve: true
 domain_set:
@@ -14365,6 +14365,7 @@ domain_suffix_set:
 - banxueketang.com
 - banye.tech
 - banyiyi.com
+- banyu.com
 - banyuetan.org
 - banyuetanapp.com
 - banyuetanedu.com
@@ -58977,6 +58978,7 @@ domain_suffix_set:
 - kr126.com
 - krahag.com
 - krd168.com
+- krene.com
 - krenzheng.com
 - kridol.com
 - krioqxi.com
@@ -73816,6 +73818,7 @@ domain_suffix_set:
 - prcvalve.com
 - precision-biotech.com
 - precision-biz.com
+- prelookvision.com
 - preludeid.com
 - premedglobal.com
 - presenceall.com
@@ -93571,6 +93574,7 @@ domain_suffix_set:
 - vipmro.net
 - viponlyedu.com
 - vippapi.com
+- vippeilian.com
 - vippluspai.com
 - vipqdd.com
 - vipqlz.com
@@ -99654,6 +99658,7 @@ domain_suffix_set:
 - xiaomape.com
 - xiaomark.com
 - xiaomashijia.com
+- xiaomawang.com
 - xiaomaxitong.com
 - xiaomayi.net
 - xiaomazhixing.com
@@ -101424,6 +101429,7 @@ domain_suffix_set:
 - xn--pss89e6xl72g.com
 - xn--ptua509t.com
 - xn--q20av2y36ac54a.com
+- xn--q2yz96cd1c.com
 - xn--qzwx3ij21azka.com
 - xn--r8s65df7admf92a.com
 - xn--rhqr3ykwbm05aegjqxb.com
