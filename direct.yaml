@@ -1,6 +1,6 @@
 # CN 国内规则集（Egern 原生格式）
 # 来源: QuixoticHeart cn.yaml + blackmatrix7 ChinaMaxNoIP + MetaCubeX geosite cn + Loyalsoldier direct（国内部分）+ Hackl0us CN + 人工补漏，合并去重
-# 更新: 2026-12-16 | 共 112580 条
+# 更新: 2026-12-17 | 共 112633 条
 
 no_resolve: true
 domain_set:
@@ -8459,6 +8459,7 @@ domain_suffix_set:
 - 8ddbf947e1020.beer
 - 8dei.com
 - 8dexpress.com
+- 8dks.com
 - 8dn.com
 - 8dol.com
 - 8dou.com
@@ -9760,6 +9761,7 @@ domain_suffix_set:
 - abcs8.com
 - abcsbank.com
 - abctime.com
+- abctimecdn.com
 - abctougu.com
 - abcve.com
 - abcxyzkk.xyz
@@ -12770,6 +12772,7 @@ domain_suffix_set:
 - arcticray.com
 - arctiler.com
 - arctime.org
+- arctime.pro
 - ard-china.com
 - ardsec.com
 - areader.com
@@ -20495,6 +20498,8 @@ domain_suffix_set:
 - chaobohui.com
 - chaodamould.com
 - chaodavalves.com
+- chaodingjizhi.com
+- chaodingroi.com
 - chaodu123.com
 - chaofan.com
 - chaofanlin.com
@@ -23492,6 +23497,7 @@ domain_suffix_set:
 - cmr-co.com
 - cmread.com
 - cmreltd.com
+- cmrh.com
 - cmri.cc
 - cmrid.com
 - cms1924.org
@@ -34280,6 +34286,7 @@ domain_suffix_set:
 - feinews.com
 - feiniao.name
 - feiniao360.com
+- feiniaobt.com
 - feiniaomy.com
 - feiniaowangluo.com
 - feiniu.com
@@ -35411,6 +35418,7 @@ domain_suffix_set:
 - fosunmetal.com
 - fosunpharma.com
 - fosunwanbang.com
+- fosunxcz.com
 - fotao9.com
 - fotile.com
 - fotileglobal.com
@@ -36710,6 +36718,7 @@ domain_suffix_set:
 - gaode.com
 - gaodilicai.com
 - gaodimed.com
+- gaoding.art
 - gaoding.com
 - gaoduan.cc
 - gaoduguoji.com
@@ -38927,6 +38936,7 @@ domain_suffix_set:
 - gnway.cc
 - gnway.com
 - gnway.org
+- gny.net
 - gnzad.com
 - go-admin.com
 - go-behind.one
@@ -39796,6 +39806,7 @@ domain_suffix_set:
 - gtjt.com
 - gtk-china.com
 - gtkj.tech
+- gtl-test.com
 - gtlggy.com
 - gtlrxt.com
 - gtm-a1b2.com
@@ -40216,6 +40227,7 @@ domain_suffix_set:
 - gulove.com
 - gulu.tv
 - gulu001.com
+- gulufenfa.com
 - gulugj.com
 - gululu.com
 - guluyou.com
@@ -40564,6 +40576,7 @@ domain_suffix_set:
 - gxar.com
 - gxasjc.com
 - gxasjn.com
+- gxau.net
 - gxawjmy.com
 - gxaxjy.com
 - gxaxpc.com
@@ -44847,6 +44860,7 @@ domain_suffix_set:
 - heicha.com
 - heicheng51.com
 - heidiankeji.com
+- heifeichixu.com
 - heightindustry.com
 - heiguang.com
 - heiguang.net
@@ -45416,6 +45430,7 @@ domain_suffix_set:
 - hgj.com
 - hgj668.com
 - hgjart.com
+- hgjjgl.com
 - hgjl.net
 - hgjob.com
 - hglaser.com
@@ -47126,6 +47141,7 @@ domain_suffix_set:
 - houseimg.com
 - houshaoan.com
 - housoo.com
+- houwei-tech.com
 - houwuedu.com
 - houxue.com
 - houyicaiji.com
@@ -48934,6 +48950,7 @@ domain_suffix_set:
 - hx-parking.com
 - hx-qt.com
 - hx-r.com
+- hx0.store
 - hx008.com
 - hx008.net
 - hx110.com
@@ -51218,6 +51235,7 @@ domain_suffix_set:
 - imgzy360.com
 - imhan.com
 - imhdr.com
+- imhu.ink
 - imhuchao.com
 - imiaomeng.com
 - imibaby.net
@@ -51996,6 +52014,7 @@ domain_suffix_set:
 - ireadweek.com
 - ireadyit.com
 - irealcare.com
+- irealer.com
 - irealtech.com
 - irecyclingtimes.com
 - iredwhale.com
@@ -53768,6 +53787,7 @@ domain_suffix_set:
 - jianpu99.net
 - jianq.com
 - jianqiaochina.com
+- jianqingtech.com
 - jianqiyl.com
 - jianshe99.com
 - jiansheku.com
@@ -54135,6 +54155,7 @@ domain_suffix_set:
 - jihuoyx.com
 - jiiaa.com
 - jiimore.com
+- jijia-co.com
 - jijia.com
 - jijiaerp.com
 - jijiagames.com
@@ -54613,6 +54634,7 @@ domain_suffix_set:
 - jinshengtang.net
 - jinsheyi.com
 - jinshi-nj.com
+- jinshida2025.com
 - jinshileasing.com
 - jinshisoft.com
 - jinshitan.com
@@ -56552,6 +56574,7 @@ domain_suffix_set:
 - jufa.vip
 - jufaanli.com
 - jufair.com
+- jufenba.com
 - jufeng313.com
 - jufengcap.com
 - jufengcompany.com
@@ -57749,6 +57772,7 @@ domain_suffix_set:
 - kantianqi.net
 - kantsuu.com
 - kantu.com
+- kanturj.com
 - kanv7k.live
 - kanwuye.com
 - kanwz.net
@@ -58388,6 +58412,7 @@ domain_suffix_set:
 - kingdraw.com
 - kingdun.net
 - kingexplorer.com
+- kingfeer.com
 - kingfu-china.com
 - kingfulai.com
 - kinggoo.com
@@ -59503,6 +59528,7 @@ domain_suffix_set:
 - kunshandx.com
 - kunst-x.com
 - kuntaihotel.com
+- kuntapp.com
 - kuntin.com
 - kunyamedical.com
 - kuo-yi.com
@@ -66105,6 +66131,7 @@ domain_suffix_set:
 - mimi518.com
 - mimidi.com
 - mimimeu.com
+- mimipow.com
 - mimiyc.net
 - mimo51.com
 - mimomim.com
@@ -66889,6 +66916,7 @@ domain_suffix_set:
 - mojitest.com
 - mojitok-c.com
 - mojocube.com
+- mojuedu.com
 - mojusteel.com
 - mojy.xyz
 - mok8uptsmk19.com
@@ -67888,6 +67916,7 @@ domain_suffix_set:
 - mynb8.com
 - myndj.com
 - mynee.com
+- mynocode.host
 - myo.ink
 - myoas.com
 - myoas.net
@@ -71085,6 +71114,7 @@ domain_suffix_set:
 - oi-wiki.com
 - oi-wiki.org
 - oi3g.com
+- oiapi.net
 - oiaqye7985.com
 - oicat.com
 - oicp.io
@@ -72201,6 +72231,7 @@ domain_suffix_set:
 - panasonic-door.com
 - panawincn.com
 - panbrake.com
+- pancares.com
 - panchinasports.com
 - panchip.com
 - panchuang.net
@@ -73006,6 +73037,7 @@ domain_suffix_set:
 - piccamc.com
 - picchealth.com
 - piccjs.com
+- picclife.com
 - picdlb.com
 - picdns.com
 - picing.com
@@ -73216,6 +73248,7 @@ domain_suffix_set:
 - pipuda.com
 - piqs.com
 - piscesys.com
+- pistag.com
 - pisx.com
 - pitayaio.com
 - piuqiupia.com
@@ -75656,6 +75689,7 @@ domain_suffix_set:
 - qjcz.com
 - qjdchina.com
 - qjfy.com
+- qjfyx.com
 - qjhlw.com
 - qjhm.com
 - qjia.com
@@ -76674,6 +76708,7 @@ domain_suffix_set:
 - quumibao.com
 - quumii.com
 - quvisa.com
+- quwan.co
 - quwan.com
 - quwangming.com
 - quwenqing.com
@@ -77900,6 +77935,7 @@ domain_suffix_set:
 - rj.link
 - rj668.com
 - rjaaa.com
+- rjche.com
 - rjdownd.com
 - rjetech.com
 - rjeye.com
@@ -78375,6 +78411,7 @@ domain_suffix_set:
 - rtyy.com
 - ru5sq.com
 - ruan.cloud
+- ruan789.com
 - ruan8.com
 - ruanchaomin.com
 - ruanduo.com
@@ -79732,6 +79769,7 @@ domain_suffix_set:
 - scyyxh.com
 - sczg.com
 - sczgzb.com
+- sczhgx.com
 - sczht.com
 - sczlsgs.com
 - sczshz.net
@@ -82660,6 +82698,7 @@ domain_suffix_set:
 - shumayin.com
 - shumazhaopian.com
 - shumeipai.net
+- shumengsomate.com
 - shumenol.com
 - shumensy.com
 - shumiao.com
@@ -83904,6 +83943,7 @@ domain_suffix_set:
 - smart2pay.com
 - smart400.com
 - smartautoclub.com
+- smartbed.ink
 - smartbunniemen.com
 - smartcar.zone
 - smartcarrace.com
@@ -84491,6 +84531,7 @@ domain_suffix_set:
 - soocor.com
 - sood6.com
 - soofel.com
+- soofun.online
 - soogf.com
 - soogif.com
 - soohaid.com
@@ -87399,6 +87440,7 @@ domain_suffix_set:
 - szydyy.com
 - szyfai.com
 - szyfdz.net
+- szyfyy.com
 - szygcgpt.com
 - szyh.org
 - szyhja.com
@@ -88867,6 +88909,7 @@ domain_suffix_set:
 - teodns.com
 - teodns.net
 - teown.com
+- teoyouth.com
 - tepcb.com
 - tepin.hk
 - tequanma.com
@@ -89826,6 +89869,7 @@ domain_suffix_set:
 - tjfengfan.com
 - tjfer.com
 - tjflcpw.com
+- tjfuxinjia.com
 - tjfxdx.com
 - tjfxhb.com
 - tjfytech.com
@@ -91593,6 +91637,7 @@ domain_suffix_set:
 - tvhuan.com
 - tvjianshen.com
 - tvkuai.com
+- tvlumi.com
 - tvmao.com
 - tvoao.com
 - tvodapi.com
@@ -94074,6 +94119,7 @@ domain_suffix_set:
 - vqudo.com
 - vqudochina.com
 - vr-cat.com
+- vr001.net
 - vr186.com
 - vr42.com
 - vrbeing.com
@@ -94761,6 +94807,7 @@ domain_suffix_set:
 - wanxiangyouxian.com
 - wanxiaochu.com
 - wanxie.cc
+- wanxinggames.com
 - wanxiquan.com
 - wanyabox.com
 - wanyan.com
@@ -101007,6 +101054,7 @@ domain_suffix_set:
 - xkbjm.com
 - xkcd.in
 - xkcun.com
+- xkdaili.com
 - xkdywl.com
 - xkeirofiowef.com
 - xker.com
@@ -103309,6 +103357,7 @@ domain_suffix_set:
 - yc-petronas.com
 - yc-yinhe.com
 - yc-zj.com
+- yc027.com
 - yc0917.com
 - yc123.com
 - yc123.net
@@ -104132,6 +104181,7 @@ domain_suffix_set:
 - yifan211.com
 - yifancdn.com
 - yifancn.com
+- yifanera.com
 - yifanggl.com
 - yifanghy.com
 - yifanmedia.net
@@ -104941,6 +104991,7 @@ domain_suffix_set:
 - yjs-cdn9.com
 - yjscloud.com
 - yjsershi.com
+- yjshai.com
 - yjsmodel.com
 - yjsops.com
 - yjsry.com
@@ -105503,6 +105554,7 @@ domain_suffix_set:
 - yoooooooooo.com
 - yoopu.me
 - yooquma.com
+- yoouxuan.com
 - yooxlife.com
 - yooxun.com
 - yooyo.com
@@ -107524,6 +107576,7 @@ domain_suffix_set:
 - yykj8775.com
 - yykpx.com
 - yylending.com
+- yylit.com
 - yylivens.com
 - yylm.org
 - yymedias.com
