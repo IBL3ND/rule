@@ -554,6 +554,7 @@ domain_suffix_set:
   - luma.ai
   - lumalabs.ai
   - magiceden.io
+  - magicpath.ai
   - magnific.com
   - makerdao.com
   - makersplace.com
@@ -649,6 +650,7 @@ domain_suffix_set:
   - polymarket.com
   - pool.ntp.org
   - poolin.com
+  - potentially.com
   - pplx.ai
   - proactivebackend-pa.googleapis.com
   - probit.com
@@ -678,6 +680,7 @@ domain_suffix_set:
   - saasexch.io
   - safepal.com
   - sakana.ai
+  - sandflow.ai
   - searchgpt.com
   - segment.io
   - sentry.io
@@ -754,6 +757,7 @@ domain_suffix_set:
   - tronscan.org
   - trustwallet.com
   - trustwalletapp.com
+  - tryjuice.ai
   - ttadsmanager.com
   - ttapis.com
   - ttcdn-us.com
