@@ -483,6 +483,7 @@ domain_suffix_set:
   - gspe1-ssl.ls.apple.com
   - guzzoni.apple.com
   - h2o.ai
+  - hark.com
   - hbabit.com
   - hbfile.net
   - heco-scan.com
@@ -503,6 +504,7 @@ domain_suffix_set:
   - ideogram.ai
   - inflection.ai
   - infura.io
+  - instinct.com
   - intercom.io
   - intercomcdn.com
   - interface.feedback
@@ -717,6 +719,7 @@ domain_suffix_set:
   - thegraph.com
   - themeforest.net
   - thetie.io
+  - thinkingmachines.ai
   - tik-tokapi.com
   - tiktok-usts.net
   - tiktok.com
