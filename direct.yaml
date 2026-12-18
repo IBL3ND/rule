@@ -1,6 +1,6 @@
 # CN 国内规则集（Egern 原生格式）
 # 来源: QuixoticHeart cn.yaml + blackmatrix7 ChinaMaxNoIP + MetaCubeX geosite cn + Loyalsoldier direct（国内部分）+ Hackl0us CN + 人工补漏，合并去重
-# 更新: 2026-12-18 | 共 112662 条
+# 更新: 2026-12-19 | 共 112686 条
 
 no_resolve: true
 domain_set:
@@ -25,6 +25,7 @@ domain_set:
 - amdlive.ctnd.com.edgesuite.net
 - analytics.strava.com
 - antvlive.ab5c6921.cdnviet.com
+- apps.apple.com
 - as-hls-ww-live.akamaized.net
 - astro1.rastream.com
 - bbstv.clouducs.com
@@ -34,6 +35,7 @@ domain_set:
 - cbsnewshd-lh.akamaihd.net
 - cdn-videos.akamaized.net
 - cdn.angruo.com
+- cdn.apple-mapkit.com
 - cdn.globalsigncdn.com.cdn.cloudflare.net
 - cdn.hkdtmb.com
 - cgntv-glive.ofsdelivery.net
@@ -58,6 +60,7 @@ domain_set:
 - fm983.cityfm.tw
 - gayotv.net
 - gpb-hls.streamguys1.com
+- gs-loc-cn.apple.com
 - gstatic-cn.com
 - hb2stream1.baoxinwen.com
 - hindiabp-lh.akamaihd.net
@@ -73,6 +76,7 @@ domain_set:
 - images-cn-8.ssl-images-amazon.com
 - images-cn.ssl-images-amazon.com
 - ip.istatmenus.app
+- itunes.apple.com
 - jpts.sinovision.net
 - kcrw.streamguys1.com
 - kjzz.streamguys1.com
@@ -121,6 +125,7 @@ domain_set:
 - media.joycorp.co.kr
 - media.trrtv.com
 - mediaprima.rastream.com
+- mesu.apple.com
 - mgugaklive.nowcdn.co.kr
 - mobile.ccdntech.com
 - movie.mcas.jp
@@ -132,6 +137,7 @@ domain_set:
 - nhkwlive-xjp.akamaized.net
 - nis.stream.publicradio.org
 - nprnat-i.akamaihd.net
+- ocsp.apple.com
 - origin-a.akamaihd.ne
 - origin-a.akamaihd.net
 - ott-live.olympicchannel.com
@@ -152,6 +158,7 @@ domain_set:
 - slive.ytn.co.kr
 - sms.imagetasks.com
 - steamcommunity-a.akamaihd.net
+- store.apple.com
 - stream.baoxinwen.com
 - stream.dybtv.com
 - stream.gsjqtv.com
@@ -172,6 +179,8 @@ domain_set:
 - stream1.shopch.jp
 - stream2.cprnetwork.org
 - streamipcf.akamaized.net
+- support.apple.com
+- swcdn.apple.com
 - tl.gscm.tv
 - trtcanlitv-lh.akamaihd.net
 - tv.cnbeijing.xyz
@@ -179,12 +188,14 @@ domain_set:
 - tv.jrsncn.com
 - tv.nknews.org
 - uni6rtmp.tulix.tv
+- updates.cdn-apple.com
 - v1.one-tv.com
 - vip888.kuyun99.com
 - voa-lh.akamaihd.net
 - vss.cbnmtv.com
 - w3.wifijiangyin.com
 - wcnc-lh.akamaihd.net
+- weather-data.apple.com
 - weather-lh.akamaihd.net
 - wosu.streamguys1.com
 - wowza-stream.wbur.org
@@ -8373,6 +8384,7 @@ domain_suffix_set:
 - 88c3eaa9f1015.beer
 - 88caijing.com
 - 88cdn.com
+- 88cha.com
 - 88dushu.com
 - 88fang.com
 - 88fe6607b11011.beer
@@ -16529,6 +16541,7 @@ domain_suffix_set:
 - bjnxgbyy.com
 - bjota.com
 - bjp321.com
+- bjpaa.org
 - bjpag.com
 - bjpcyd.com
 - bjpfh.com
@@ -20115,6 +20128,7 @@ domain_suffix_set:
 - cfachina.org
 - cfanlost.com
 - cfbond.com
+- cfc108.com
 - cfc365.com
 - cfca-c.org
 - cfcf1958.com
@@ -20592,6 +20606,7 @@ domain_suffix_set:
 - chatartpro.com
 - chatdoing.com
 - chateaustarriver.com
+- chatglm.com
 - chatglm.site
 - chatgptboke.com
 - chatlabs.net
@@ -29912,6 +29927,7 @@ domain_suffix_set:
 - dongchedi.com
 - dongchediapp.com
 - dongchehui.net
+- dongchejuguang.com
 - dongcheng120.com
 - dongchenghotels.com
 - dongcheyun.com
@@ -43662,6 +43678,7 @@ domain_suffix_set:
 - haodewap.com
 - haodewap.net
 - haodf.com
+- haodf.net
 - haodf.org
 - haodiany.com
 - haodiaoyu.com
@@ -56566,6 +56583,7 @@ domain_suffix_set:
 - judajia.com
 - judehahh.tech
 - judong-1.com
+- judongche.com
 - judouapp.com
 - juduoping.com
 - jue.so
@@ -61004,6 +61022,7 @@ domain_suffix_set:
 - letschuhai.com
 - letsfilm.org
 - letsgaga.com
+- letsign.com
 - letsinno.com
 - letssepub.com
 - letsvisa.com
@@ -73533,6 +73552,7 @@ domain_suffix_set:
 - point-memory.com
 - poiuytw.com
 - poizon.com
+- poizon.net
 - poj.org
 - pojianyunfu.com
 - poke203.com
@@ -74885,6 +74905,7 @@ domain_suffix_set:
 - qianfan.tv
 - qianfan123.com
 - qianfan365.com
+- qianfanapi.com
 - qianfanwanmu.com
 - qianfanyun.com
 - qianfeng.com
@@ -76091,6 +76112,7 @@ domain_suffix_set:
 - qqywf.com
 - qqyy.com
 - qqzby.net
+- qqzeng.com
 - qqzhi.com
 - qqzi.net
 - qqzimu.com
@@ -78891,6 +78913,7 @@ domain_suffix_set:
 - safbon.com
 - safe-lb.com
 - safeb2b.com
+- safecaptcha.com
 - safecenter.com
 - safeglp.com
 - safehoo.com
@@ -88783,6 +88806,7 @@ domain_suffix_set:
 - tencentmeeting.com
 - tencentmfa.com
 - tencentmind.com
+- tencentmiying.com
 - tencentmovie.com
 - tencentmusic.com
 - tencentoa.com
