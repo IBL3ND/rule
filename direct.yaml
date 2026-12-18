@@ -1,6 +1,6 @@
 # CN 国内规则集（Egern 原生格式）
 # 来源: QuixoticHeart cn.yaml + blackmatrix7 ChinaMaxNoIP + MetaCubeX geosite cn + Loyalsoldier direct（国内部分）+ Hackl0us CN + 人工补漏，合并去重
-# 更新: 2026-12-17 | 共 112641 条
+# 更新: 2026-12-18 | 共 112662 条
 
 no_resolve: true
 domain_set:
@@ -2190,6 +2190,7 @@ domain_suffix_set:
 - 1718world.com
 - 171tax.com
 - 171win.net
+- 172.com
 - 17207.com
 - 17293879b10261.beer
 - 172haoka.vip
@@ -10992,6 +10993,7 @@ domain_suffix_set:
 - airchinacargo.com
 - airchinagroup.com
 - airchinaim.com
+- airchinalimited.com
 - airchinamedia.com
 - aircourses.com
 - aircx.bid
@@ -11440,6 +11442,7 @@ domain_suffix_set:
 - alihealth.hk
 - alihealth.net
 - alihh.com
+- alihive.com
 - alihuahua.com
 - aliimg.com
 - aliiotapp.com
@@ -11806,6 +11809,7 @@ domain_suffix_set:
 - amanyi.com
 - amap-cdn.com
 - amap.com
+- amap.net
 - amapauto.com
 - amarsoft.com
 - amassfreight.com
@@ -12797,6 +12801,7 @@ domain_suffix_set:
 - arkfeng.xyz
 - arkfwq.com
 - arkid.cc
+- arknights.com
 - arknightsframeassistant.com
 - arkoo.com
 - arkrdigital.com
@@ -20579,6 +20584,7 @@ domain_suffix_set:
 - chaseyanyu.net
 - chashebao.com
 - chashudi.com
+- chaspark.com
 - chat2db-ai.com
 - chat778.com
 - chatairc.com
@@ -28472,6 +28478,8 @@ domain_suffix_set:
 - deweier.com
 - deweisi.net
 - dewmobile.net
+- dewu-inner.com
+- dewu.co
 - dewu.com
 - dewu.net
 - dewucdn.com
@@ -30573,6 +30581,7 @@ domain_suffix_set:
 - du.biz
 - du7.com
 - du8.com
+- du8.ltd
 - dualaid.com
 - dualspace.com
 - dualspacetech.com
@@ -33071,6 +33080,7 @@ domain_suffix_set:
 - eueui.com
 - eufc.org
 - euforums.com
+- eufycn.com
 - euhhob.com
 - eui.cc
 - euibe.com
@@ -34472,6 +34482,7 @@ domain_suffix_set:
 - fengniao.com
 - fengniaohd.com
 - fengniaojianzhan.com
+- fengniaojipei.net
 - fengniaourl.com
 - fengone.com
 - fengpintech.com
@@ -71003,6 +71014,7 @@ domain_suffix_set:
 - ocssaas.com
 - oct-asia.com
 - oct-cts.com
+- octavedge.com
 - octbay.com
 - octcommercial.com
 - octeshow.com
@@ -72917,6 +72929,7 @@ domain_suffix_set:
 - phoemix.net
 - phoenix-ea.com
 - phoenixfilters.net
+- phoenixmiles.com
 - phoenixtea.org
 - phoenixtv.com
 - phoent.com
@@ -82085,6 +82098,7 @@ domain_suffix_set:
 - shiyutianqi.com
 - shizhanxia.com
 - shizhuang-inc.com
+- shizhuang-inc.net
 - shizhuolin.com
 - shizhuonet.com
 - shjakfyy.com
@@ -87592,6 +87606,7 @@ domain_suffix_set:
 - taaas.org
 - taagoo.com
 - tabalt.net
+- tabbit.com
 - tabbitbrowser.com
 - tableauxmly.com
 - tabuzhe.com
@@ -92399,6 +92414,7 @@ domain_suffix_set:
 - ukvisacenterd.com
 - ulab360.com
 - ulamps.com
+- ulanzistudio.com
 - ulanzou.com
 - ulapia.com
 - ule.com
@@ -94867,6 +94883,7 @@ domain_suffix_set:
 - warcraftchina.com
 - warframeofficial.com
 - warhammertech.com
+- warmcar.com
 - warmchina121.com
 - warmjar.com
 - warom.com
@@ -103579,6 +103596,7 @@ domain_suffix_set:
 - ydr.me
 - ydsaso.com
 - ydscan.net
+- ydshengxue.com
 - ydsjpt.com
 - ydsrmyy.com
 - ydstatic.com
@@ -105719,6 +105737,7 @@ domain_suffix_set:
 - youku.org
 - youkua.net
 - youkud.com
+- youkuhonor.com
 - youkuimg.icu
 - youkupic.com
 - youkuyouku.pro
@@ -106085,6 +106104,7 @@ domain_suffix_set:
 - yqbdt.com
 - yqbimg.com
 - yqbimg.net
+- yqbmall.com
 - yqchjd.com
 - yqcn.com
 - yqcymj.com
@@ -111859,6 +111879,7 @@ domain_suffix_set:
 - ztmao.com
 - ztmvip.com
 - ztn.com
+- ztna-dingtalk.com
 - ztnews.net
 - ztno.com
 - ztnwork.com
