@@ -1,7 +1,7 @@
 # AI + TikTok + 虚拟货币分流规则合集
 # 合并自 blackmatrix7 (TikTok/OpenAI)、Repcz (TikTok/OpenAI/AI/Crypto)、EAlyce (OpenAI)、YUDIDIFEI (AI)、yfamilys (Binance) 共 9 个规则集，去重后合并为 Egern 规则集格式
-# 更新: 2026-12-18 | 共 811 条
-# 另人工补充 62 条（主流交易所/钱包/DeFi/AI 服务 + 多源对比分析补漏）
+# 更新: 2026-12-19 | 共 842 条
+# 另人工补充 93 条（主流交易所/钱包/DeFi/AI 服务 + 多源对比分析补漏）
 
 no_resolve: true
 domain_set:
@@ -151,9 +151,11 @@ domain_suffix_set:
   - aiplatform.googleapis.com
   - aisandbox-pa.googleapis.com
   - aistudio.google.com
+  - alchemy.com
   - algolia.net
   - ampcode.com
   - ampworkers.com
+  - ankr.com
   - ant.dev
   - anthropic.com
   - anthropic.com.cn
@@ -172,6 +174,7 @@ domain_suffix_set:
   - apps.mzstatic.com
   - appsflayer.com
   - apy999.com
+  - arbiscan.io
   - arbitrum.io
   - arena.ai
   - artificialanalysis.ai
@@ -185,6 +188,7 @@ domain_suffix_set:
   - awsapps.com
   - awsstatic.com
   - bard.google.com
+  - basescan.org
   - bfl.ai
   - bgstatic.com
   - bibox.com
@@ -240,12 +244,15 @@ domain_suffix_set:
   - bitmex.com
   - bitnodes.earn.com
   - bitquick.co
+  - bitrue.com
   - bitsquare.io
   - bitstamp.net
   - bittrex.com
+  - blackbox.ai
   - block.one
   - blockchain.com
   - blockchair.com
+  - blofin.com
   - bloks.io
   - blur.io
   - bmwweb.solutions
@@ -278,11 +285,13 @@ domain_suffix_set:
   - byteglb.com
   - byteicdn.com
   - byteigtm.com
+  - byteimg.com
   - byteintl.com
   - byteintl.net
   - byteintlapi.com
   - byteoversea.com
   - byteoversea.net
+  - byteplus.com
   - bytetcdn.com
   - bytetree.com
   - capcut.com
@@ -338,6 +347,7 @@ domain_suffix_set:
   - coincheck.com
   - coincheckup.com
   - coincodex.com
+  - coinex.com
   - coingecko.com
   - coinglass.com
   - coinmarketcap.com
@@ -359,6 +369,7 @@ domain_suffix_set:
   - copilot.cloud.microsoft
   - copilot.com
   - copilot.microsoft.com
+  - copy.ai
   - coze.com
   - cp4.cloudflare.com
   - crewai.com
@@ -383,6 +394,7 @@ domain_suffix_set:
   - dcabtc.com
   - debank.com
   - deepinfra.com
+  - deepl.com
   - deepmind.com
   - deepmind.google
   - deepwiki.com
@@ -502,6 +514,7 @@ domain_suffix_set:
   - icodrops.com
   - identrust.com
   - ideogram.ai
+  - imtoken.io
   - inflection.ai
   - infura.io
   - instinct.com
@@ -532,6 +545,7 @@ domain_suffix_set:
   - labstailwind.pa.googleapis.com
   - langchain.com
   - launchdarkly.com
+  - lbank.com
   - lcicat.org
   - lcicollections.org
   - ledger.com
@@ -602,6 +616,8 @@ domain_suffix_set:
   - notebooklm.google
   - notebooklm.google.com
   - notegpt.io
+  - notion.site
+  - notion.so
   - nousresearch.com
   - novelai.net
   - novita.ai
@@ -640,15 +656,18 @@ domain_suffix_set:
   - perplexity.ai
   - perplexity.com
   - phantom.app
+  - phemex.com
   - phind.com
   - pi.ai
   - pika.art
+  - pionex.com
   - pixverse.ai
   - plannotator.ai
   - poe.com
   - poecdn.net
   - poloniex.com
   - poly.network
+  - polygonscan.com
   - polymarket.com
   - pool.ntp.org
   - poolin.com
@@ -661,7 +680,9 @@ domain_suffix_set:
   - q.eu-central-1.amazonaws.com
   - q.us-east-1.amazonaws.com
   - qoder.com
+  - quicknode.com
   - rabby.io
+  - rainbow.me
   - raydium.io
   - recraft.ai
   - reka.ai
@@ -680,6 +701,7 @@ domain_suffix_set:
   - saasexch.com
   - saasexch.info
   - saasexch.io
+  - safe.global
   - safepal.com
   - sakana.ai
   - sandflow.ai
@@ -691,6 +713,7 @@ domain_suffix_set:
   - sider.ai
   - sillylittleguy.org
   - smoot.apple.com
+  - snowtrace.io
   - snssdk.com
   - solana.com
   - solscan.io
@@ -724,6 +747,7 @@ domain_suffix_set:
   - tiktok-usts.net
   - tiktok.com
   - tiktok.in
+  - tiktokapis.com
   - tiktokcdn-eu.com
   - tiktokcdn-eu.net
   - tiktokcdn-in.com
@@ -731,6 +755,7 @@ domain_suffix_set:
   - tiktokcdn.com
   - tiktokd.net
   - tiktokd.org
+  - tiktokforbusiness.com
   - tiktokglobalshop.com
   - tiktokglobalshopv.com
   - tiktokmusic.app
@@ -748,6 +773,7 @@ domain_suffix_set:
   - tokenpocket.pro
   - tokenterminal.com
   - tokenview.com
+  - tonscan.org
   - tradeblock.com
   - traderjoexyz.com
   - tradingview.com
@@ -779,6 +805,7 @@ domain_suffix_set:
   - v0.app
   - v0.dev
   - velodrome.finance
+  - vertexprotocol.com
   - vfat.tools
   - vibes.ai
   - viewbase.com
@@ -787,9 +814,12 @@ domain_suffix_set:
   - walletconnect.org
   - watchtheburn.com
   - wbtc.network
+  - whitebit.com
   - windsurf.build
   - windsurf.com
+  - woox.io
   - x.ai
+  - xt.com
   - you.com
   - youmind.ai
   - youmind.com
@@ -799,6 +829,7 @@ domain_suffix_set:
   - zb.io
   - zb.live
   - zed.dev
+  - zerion.io
   - zkscan.io
   - zksync.io
 domain_wildcard_set:
