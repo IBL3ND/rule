@@ -1,6 +1,6 @@
 # CN 国内规则集（Egern 原生格式）
 # 来源: QuixoticHeart cn.yaml + blackmatrix7 ChinaMaxNoIP + MetaCubeX geosite cn + Loyalsoldier direct（国内部分）+ Hackl0us CN + 人工补漏，合并去重
-# 更新: 2026-12-20 | 共 112687 条
+# 更新: 2026-12-20 | 共 112668 条
 
 no_resolve: true
 domain_set:
@@ -2032,7 +2032,6 @@ domain_suffix_set:
 - keey.sh
 - kewu.cc
 - kf5.com
-- kimi.ai
 - kina.cc
 - kj3.com
 - kjt.com
@@ -2114,7 +2113,6 @@ domain_suffix_set:
 - mbd.pub
 - mcoo.cc
 - mcue.cc
-- mdex.co
 - mdl.ink
 - me.news
 - me1.ltd
@@ -7112,7 +7110,6 @@ domain_suffix_set:
 - mcyz.com
 - mczz.net
 - mddj.com
-- mdex.com
 - mdm.plus
 - mdmt.com
 - mdtu.com
@@ -20979,7 +20976,6 @@ domain_suffix_set:
 - qnssl.com
 - qnvip.com
 - qnzyy.com
-- qoder.com
 - qolai.com
 - qoocc.com
 - qooic.com
@@ -28110,7 +28106,6 @@ domain_suffix_set:
 - aimeas.com
 - aimeike.tv
 - aimo2o.com
-- aimoon.com
 - aimsen.com
 - aip-gz.com
 - aipage.com
@@ -38873,7 +38868,6 @@ domain_suffix_set:
 - minhow.com
 - minibg.com
 - minieye.cc
-- minimax.io
 - miniso.com
 - miniui.com
 - minking.cc
@@ -39975,7 +39969,6 @@ domain_suffix_set:
 - okjike.com
 - okk123.com
 - okktee.com
-- oklink.com
 - oklpoi.com
 - okmart.com
 - okpush.com
@@ -40455,7 +40448,6 @@ domain_suffix_set:
 - psjxty.com
 - pslkzs.com
 - psnine.com
-- pstatp.com
 - pstips.net
 - pt8866.xyz
 - ptfish.com
@@ -42296,7 +42288,6 @@ domain_suffix_set:
 - snoone.com
 - snowjy.com
 - snsfun.com
-- snssdk.com
 - snsyhg.com
 - snuoen.com
 - snylex.com
@@ -56966,7 +56957,6 @@ domain_suffix_set:
 - moonfly.net
 - moonjer.com
 - moonsec.com
-- moonshot.ai
 - moonton.com
 - moonvy.cool
 - moorext.com
@@ -65123,7 +65113,6 @@ domain_suffix_set:
 - bytegle.tech
 - bytegslb.com
 - byteimgc.com
-- byteintl.net
 - bytemedi.com
 - byteorge.com
 - bytesslb.net
@@ -74465,7 +74454,6 @@ domain_suffix_set:
 - tl-vogue.com
 - tliveapi.com
 - tliveapp.com
-- tlivecdn.com
 - tlivedal.com
 - tlivedns.com
 - tlivertc.com
@@ -78234,7 +78222,6 @@ domain_suffix_set:
 - bilivideo.com
 - bilivideo.net
 - bim-times.com
-- binancezh.kim
 - binaryai.tech
 - bingganqy.com
 - binglixue.com
@@ -78436,8 +78423,6 @@ domain_suffix_set:
 - bytecdntp.com
 - bytecloud.com
 - byted-edu.com
-- bytedance.com
-- bytedance.net
 - bytedance.org
 - bytegecko.com
 - bytegoofy.com
@@ -85828,7 +85813,6 @@ domain_suffix_set:
 - tliveigtm.com
 - tlivemcdn.com
 - tliveplay.com
-- tlivepush.com
 - tlivertc2.com
 - tlivesdk2.com
 - tlivesrc2.com
@@ -85964,7 +85948,6 @@ domain_suffix_set:
 - ttjianbao.com
 - ttpaihang.com
 - tttuangou.net
-- ttwebview.com
 - ttxuanpai.com
 - ttyingqiu.com
 - ttyongche.com
@@ -88882,7 +88865,6 @@ domain_suffix_set:
 - billionseo.com
 - billowlink.com
 - bimfmchina.com
-- binancezh.link
 - binbinbiji.com
 - binfenniao.com
 - binfenquzu.com
@@ -94342,7 +94324,6 @@ domain_suffix_set:
 - tieshuwang.net
 - tiger-code.com
 - tiger-info.com
-- tik-tokapi.com
 - tikersport.com
 - tillglance.com
 - timeofdate.com
