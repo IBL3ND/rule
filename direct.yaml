@@ -1,6 +1,6 @@
 # CN 国内规则集（Egern 原生格式）
 # 来源: QuixoticHeart cn.yaml + blackmatrix7 ChinaMaxNoIP + MetaCubeX geosite cn + Loyalsoldier direct（国内部分）+ Hackl0us CN + 人工补漏，合并去重
-# 更新: 2026-12-20 | 共 112668 条
+# 更新: 2026-12-20 | 共 112670 条
 
 no_resolve: true
 domain_set:
@@ -32451,6 +32451,7 @@ domain_suffix_set:
 - fleyun.com
 - flgame.net
 - fliggy.com
+- flowus.com
 - fltcsb.com
 - flxdns.com
 - fly139.com
@@ -37730,6 +37731,7 @@ domain_suffix_set:
 - kumiao.com
 - kumiao.vip
 - kunduo.com
+- kunlun.com
 - kuntin.com
 - kuo-yi.com
 - kuobuy.com
