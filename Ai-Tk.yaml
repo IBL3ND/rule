@@ -1,6 +1,6 @@
 # AI + TikTok + 虚拟货币分流规则合集
 # 合并自 blackmatrix7 (TikTok/OpenAI)、Repcz (TikTok/OpenAI/AI/Crypto)、EAlyce (OpenAI)、YUDIDIFEI (AI)、yfamilys (Binance) 共 9 个规则集，去重后合并为 Egern 规则集格式
-# 更新: 2026-12-23 | 共 897 条
+# 更新: 2026-12-23 | 共 895 条
 # 另人工补充 105 条（主流交易所/钱包/DeFi/AI 服务 + 多源对比分析补漏）
 
 no_resolve: true
@@ -61,7 +61,6 @@ domain_set:
   - images.higgs.ai
   - imagine.meta.com
   - in.appcenter.ms
-  - integrate.api.nvidia.com
   - lf16-campaign.ttlstatic.com
   - lf16-csp.oecstatic.com
   - lf16-effectcdn.byteeffecttos-g.com
@@ -855,7 +854,6 @@ domain_suffix_set:
   - uniswap.org
   - upbit.com
   - v0.app
-  - v0.com
   - v0.dev
   - velodrome.finance
   - vfat.tools
