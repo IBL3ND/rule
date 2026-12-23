@@ -1,6 +1,6 @@
 # AI + TikTok + 虚拟货币分流规则合集
 # 合并自 blackmatrix7 (TikTok/OpenAI)、Repcz (TikTok/OpenAI/AI/Crypto)、EAlyce (OpenAI)、YUDIDIFEI (AI)、yfamilys (Binance) 共 9 个规则集，去重后合并为 Egern 规则集格式
-# 更新: 2026-12-23 | 共 895 条
+# 更新: 2026-12-23 | 共 889 条
 # 另人工补充 105 条（主流交易所/钱包/DeFi/AI 服务 + 多源对比分析补漏）
 
 no_resolve: true
@@ -548,8 +548,6 @@ domain_suffix_set:
   - intotheblock.com
   - invideo.io
   - ipfs.io
-  - ipstatp.com
-  - isnssdk.com
   - jasper.ai
   - jaxx.io
   - jetbrains.ai
@@ -714,7 +712,6 @@ domain_suffix_set:
   - proactivebackend-pa.googleapis.com
   - probit.com
   - producer.ai
-  - pstatp.com
   - pump.fun
   - q.eu-central-1.amazonaws.com
   - q.us-east-1.amazonaws.com
@@ -749,13 +746,10 @@ domain_suffix_set:
   - searchgpt.com
   - segment.io
   - sentry.io
-  - sgpstatp.com
-  - sgsnssdk.com
   - sider.ai
   - sillylittleguy.org
   - smoot.apple.com
   - snowtrace.io
-  - snssdk.com
   - solana.com
   - solscan.io
   - sonauto.ai
