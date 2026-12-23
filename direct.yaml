@@ -60,7 +60,6 @@ domain_set:
 - 156zy.suyunbo.tv
 - hls.qguiyang.com
 - hls.qxtv0763.com
-- itunes.apple.com
 - live.sjsgdzx.com
 - live.tvbaoji.com
 - live.ybtvyun.com
@@ -103302,6 +103301,7 @@ domain_suffix_set:
 - itaoxiaoshuo.com
 - itcodemonkey.com
 - itigergrowth.com
+- itunes.apple.com
 - iusertracker.com
 - ivolces-test.com
 - iyishengyuan.com
