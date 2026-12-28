@@ -1,6 +1,6 @@
 # CN 国内规则集（Egern 原生格式）
 # 来源: QuixoticHeart cn.yaml + blackmatrix7 ChinaMaxNoIP + MetaCubeX geosite cn + Loyalsoldier direct（国内部分）+ Hackl0us CN + 人工补漏，合并去重
-# 更新: 2026-12-27 | 共 112723 条
+# 更新: 2026-12-28 | 共 112723 条
 
 no_resolve: true
 domain_set:
@@ -40463,6 +40463,7 @@ domain_suffix_set:
 - psjxty.com
 - pslkzs.com
 - psnine.com
+- pstatp.com
 - pstips.net
 - pt8866.xyz
 - ptfish.com
@@ -42306,6 +42307,7 @@ domain_suffix_set:
 - snoone.com
 - snowjy.com
 - snsfun.com
+- snssdk.com
 - snsyhg.com
 - snuoen.com
 - snylex.com
@@ -84292,7 +84294,6 @@ domain_suffix_set:
 - pros-view.com
 - przhushou.com
 - psr-china.com
-- pstatp.com
 - ptah-tech.com
 - ptyoubike.com
 - pubbcsapp.com
@@ -111942,7 +111943,6 @@ domain_suffix_set:
 - sjwec-tencentclb.work
 - skyray-instrument.com
 - smarts-isoftstone.com
-- snssdk.com
 - st.dl.pinyuncloud.com
 - star-new-material.com
 - static.cdnetworks.com
