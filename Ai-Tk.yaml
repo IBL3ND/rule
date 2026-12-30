@@ -276,6 +276,7 @@ domain_suffix_set:
   - cursor.sh
   - deepl.com
   - eigent.ai
+  - fathom.ai
   - gamma.app
   - google.ai
   - grazie.ai
@@ -574,7 +575,6 @@ domain_suffix_set:
   - earendil.com
   - ethereum.org
   - etherscan.io
-  - fathom.video
   - fireflies.ai
   - fireworks.ai
   - fragment.com
