@@ -1,6 +1,6 @@
 # CN 国内规则集（Egern 原生格式）
 # 来源: QuixoticHeart cn.yaml + blackmatrix7 ChinaMaxNoIP + MetaCubeX geosite cn + Loyalsoldier direct（国内部分）+ Hackl0us CN + 人工补漏，合并去重
-# 更新: 2027-01-01 | 共 108839 条
+# 更新: 2027-01-01 | 共 108864 条
 
 no_resolve: true
 domain_set:
@@ -1659,6 +1659,7 @@ domain_suffix_set:
 - dule.cc
 - dute.me
 - dwq.com
+- dwz0.cc
 - dxgg.co
 - dxr.com
 - dxy.com
@@ -8114,6 +8115,7 @@ domain_suffix_set:
 - tidb.net
 - tielu.cc
 - tijox.hk
+- tiku.com
 - tikv.org
 - tisi.org
 - tita.com
@@ -8518,6 +8520,7 @@ domain_suffix_set:
 - wjyh.com
 - wjyw.com
 - wk78.com
+- wkfm.net
 - wksc.com
 - wkzf.com
 - wkzk.com
@@ -17905,6 +17908,7 @@ domain_suffix_set:
 - kd315.com
 - kdadj.com
 - kdcnu.com
+- kdfpy.com
 - kdhaf.com
 - kdige.com
 - kdlgs.com
@@ -23746,6 +23750,7 @@ domain_suffix_set:
 - xuetu.net
 - xueui.com
 - xuexb.com
+- xuexi.com
 - xujun.org
 - xukou.net
 - xunan.com
@@ -31033,6 +31038,7 @@ domain_suffix_set:
 - edojia.com
 - edu-cj.com
 - edu-nw.com
+- edu118.com
 - edu510.com
 - edu777.com
 - eduaaf.com
@@ -38278,6 +38284,7 @@ domain_suffix_set:
 - naruto.red
 - narwal.com
 - nas-ya.com
+- nassch.com
 - nasyeo.com
 - nasyun.com
 - nat123.com
@@ -42205,6 +42212,7 @@ domain_suffix_set:
 - teamall.cc
 - teandy.com
 - tebie6.com
+- tec-do.com
 - tecbbs.com
 - techan.com
 - techo.chat
@@ -43971,6 +43979,7 @@ domain_suffix_set:
 - xf1233.com
 - xf24ms.com
 - xfb315.com
+- xfb365.com
 - xfinfr.com
 - xflapp.com
 - xflimg.com
@@ -46110,6 +46119,7 @@ domain_suffix_set:
 - zmndjm.com
 - zmnedu.com
 - zmobuy.com
+- zmoyun.com
 - zmtqsh.com
 - zmz001.com
 - zmzapi.com
@@ -50766,6 +50776,7 @@ domain_suffix_set:
 - ezhicai.com
 - ezhiwan.com
 - ezhupei.com
+- ezijing.com
 - ezlippi.com
 - ezreal.cool
 - eztvnet.com
@@ -56750,6 +56761,7 @@ domain_suffix_set:
 - qingting.fm
 - qingxun.com
 - qingyun.com
+- qingyxr.com
 - qinheng.com
 - qiniucc.com
 - qiniucs.com
@@ -57963,6 +57975,7 @@ domain_suffix_set:
 - springx.fun
 - sprixin.com
 - spsb114.com
+- spsspro.com
 - spthome.com
 - spvtime.com
 - spyouxi.com
@@ -70241,6 +70254,7 @@ domain_suffix_set:
 - ozouckzr.com
 - p-dragon.com
 - pabulika.com
+- packyapi.com
 - paibaohy.com
 - paibo365.com
 - paihang8.com
@@ -71623,6 +71637,7 @@ domain_suffix_set:
 - shanzhen.com
 - shaoerbc.org
 - shaolvjt.com
+- shaonian.com
 - shaoxiao.net
 - share123.top
 - share2uu.com
@@ -74588,6 +74603,7 @@ domain_suffix_set:
 - yongheyl.com
 - yongridt.com
 - yonkersz.com
+- yonsuite.com
 - yonyougx.com
 - yonyouny.com
 - yonyouoa.com
@@ -80488,6 +80504,7 @@ domain_suffix_set:
 - kaoshibao.com
 - kaoyagogo.com
 - kaoyan1v1.com
+- kaoyan365.com
 - kaoyanbox.net
 - kaoyancas.com
 - kaoyancas.net
@@ -80563,6 +80580,7 @@ domain_suffix_set:
 - kindobest.com
 - king-rain.com
 - kingcloud.com
+- kingdeect.com
 - kingdelgc.com
 - kingfulai.com
 - kingliton.com
@@ -85329,6 +85347,7 @@ domain_suffix_set:
 - yuncdn263.com
 - yunchuan.info
 - yundaomen.com
+- yundeeiot.com
 - yundongit.com
 - yunduncdn.com
 - yundundns.com
@@ -89611,6 +89630,7 @@ domain_suffix_set:
 - kimderlite.com
 - kindredous.com
 - kingandkey.com
+- kingdeepay.com
 - kingdeeyun.com
 - kingjin-sh.com
 - kingmagnet.com
@@ -90224,6 +90244,7 @@ domain_suffix_set:
 - miniapp360.com
 - minihaowan.com
 - mininglamp.com
+- miniscloud.com
 - minisforum.com
 - minixiazai.com
 - minor-tech.com
@@ -90272,6 +90293,7 @@ domain_suffix_set:
 - movit-tech.com
 - moxiaoying.com
 - moxingfans.com
+- moyincloud.com
 - mozartsemi.com
 - mozhenzhen.com
 - mpaascloud.com
@@ -99446,6 +99468,7 @@ domain_suffix_set:
 - cherymanuals.com
 - chexiaoliang.net
 - chezhuzhinan.com
+- chiffonmai.cloud
 - china-baiyun.com
 - china-biding.com
 - china-caihua.com
@@ -103432,6 +103455,7 @@ domain_suffix_set:
 - headingfilter.com
 - headphoneclub.com
 - healthcareyun.com
+- healthlinkiot.com
 - hebinhospital.com
 - hebpolicycube.com
 - hechangshipin.com
@@ -107849,6 +107873,7 @@ domain_suffix_set:
 - xn--swts8irvtrtr.com
 - xuanxiaozhuanjia.com
 - xujinhuancaishui.com
+- xunfeihealthcare.com
 - yancheng-culture.com
 - yangshengtang123.com
 - yantai-chuanpiao.com
